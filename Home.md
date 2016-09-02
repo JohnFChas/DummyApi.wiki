@@ -19,8 +19,20 @@ Get: /message/:id<br>
 Post: /message<br>
 Dlete: /message:id<br>
 <br>
+#### Message model:
+id: number (integer)<br>
+author: string<br>
+timeSent: date<br>
+body: string<br>
+channelId: number (integer)<br>
+channel: object<br>
+<br>
 ### Channels<br>
 Get: /channels<br>
 Get: /channels/:id<br>
 Post: /channels<br>
 Delete: /channels/:id<br>
+#### Channel model:
+id: number (integer)<br>
+name: string<br>
+messages: array
