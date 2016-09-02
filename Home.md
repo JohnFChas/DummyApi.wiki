@@ -3,17 +3,17 @@
 ## API URI: http://dummyapi.kodalagom.se/api
 
 ### Posts
-Get: /posts
-Get: /posts/:id
-
+Get: /posts<br>
+Get: /posts/:id<br>
+<br>
 ### Messages
-Get: /message
-Get: /message/:id
-Post: /message
-Dlete: /message:id
-
-### Channels
-Get: /channels
-Get: /channels/:id
-Post: /channels
-Delete: /channels/:id
+Get: /message<br>
+Get: /message/:id<br>
+Post: /message<br>
+Dlete: /message:id<br>
+<br>
+### Channels<br>
+Get: /channels<br>
+Get: /channels/:id<br>
+Post: /channels<br>
+Delete: /channels/:id<br>
