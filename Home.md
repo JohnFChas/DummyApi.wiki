@@ -17,7 +17,7 @@ body: string<br>
 Get: /message<br>
 Get: /message/:id<br>
 Post: /message<br>
-Delete: /message:id<br>
+Delete: /message/:id<br>
 <br>
 #### Message model:
 id: number (integer)<br>
