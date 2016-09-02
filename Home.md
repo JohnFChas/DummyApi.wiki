@@ -6,6 +6,13 @@
 Get: /posts<br>
 Get: /posts/:id<br>
 <br>
+#### Post model
+id: number (integer)<br>
+title: string<br>
+author: string<br>
+postDate: date<br>
+body: string<br>
+<br>
 ### Messages
 Get: /message<br>
 Get: /message/:id<br>
