@@ -14,10 +14,10 @@ postDate: date<br>
 body: string<br>
 <br>
 ### Messages
-Get: /message<br>
-Get: /message/:id<br>
-Post: /message<br>
-Delete: /message/:id<br>
+Get: /messages<br>
+Get: /messages/:id<br>
+Post: /messages<br>
+Delete: /messages/:id<br>
 <br>
 #### Message model:
 id: number (integer)<br>
