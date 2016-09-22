@@ -27,7 +27,6 @@ author: string<br>
 timeSent: date<br>
 body: string<br>
 channelId: number (integer)<br>
-channel: object<br>
 <br>
 ### Channels<br>
 Get: /channels<br>
