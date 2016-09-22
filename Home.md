@@ -5,6 +5,8 @@
 ### Posts
 Get: /posts<br>
 Get: /posts/:id<br>
+Post: /posts<br>
+Delete: /posts/:id<br>
 <br>
 #### Post model
 id: number (integer)<br>
