@@ -7,7 +7,6 @@ Get: /posts<br>
 Get: /posts/:id<br>
 Post: /posts<br>
 Put: /posts/:id<br>
-<p>Id of object in request body must match route parameter</p>
 Delete: /posts/:id<br>
 <br>
 Put: /posts/upvote/:id<br>
